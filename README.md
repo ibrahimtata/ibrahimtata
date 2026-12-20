@@ -1,5 +1,6 @@
 <h1 align="center">Merhaba, ben İbrahim 👋</h1>
 <p align="center"><b>Yazılım Mühendisi</b> · Karadeniz Teknik Üniversitesi</p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2EA043&center=true&vCenter=true&width=520&lines=Yaz%C4%B1l%C4%B1m+M%C3%BChendisi;Web+ve+masa%C3%BCst%C3%BC+uygulamalar;Fikirden+yay%C4%B1na+kadar" alt="Yazılım Mühendisi"></p>
 
 <p align="center">
   <a href="mailto:ibrahimt3.ta3@gmail.com"><img src="https://img.shields.io/badge/E--posta-ibrahimt3.ta3%40gmail.com-1f8a7a?style=flat-square&logo=gmail&logoColor=white" alt="E-posta"></a>
@@ -33,3 +34,5 @@
 | [**Şifreli Haberleşme Sistemi**](https://github.com/ibrahimtata/Kriptografik-Haberle-me-Sistemi) | AES, DES, RSA ve ECC ile şifreli istemci-sunucu uygulaması |
 | [**Random Forest Sınıflandırma**](https://github.com/ibrahimtata/Makine-Ogrenmesi-RandomForestClassifier) | Makine öğrenmesiyle veri sınıflandırma |
 | [**XOR – Yapay Sinir Ağı**](https://github.com/ibrahimtata/XOR-probleminin-yapay-sinir-aglarla-cozulmesi) | XOR problemini çözen yapay sinir ağı |
+
+<p align="center"><img src="https://raw.githubusercontent.com/ibrahimtata/XOR-probleminin-yapay-sinir-aglarla-cozulmesi/main/xor-egitim.svg" width="300" alt="XOR eğitimi"> <img src="https://raw.githubusercontent.com/ibrahimtata/Makine-Ogrenmesi-RandomForestClassifier/main/rf-sonuclar.svg" width="380" alt="Random Forest sonuçları"></p>
