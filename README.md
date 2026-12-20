@@ -33,9 +33,9 @@
 
 | Proje | Açıklama |
 | --- | --- |
-| [**Şifreli Haberleşme Sistemi**](https://github.com/ibrahimtata/Kriptografik-Haberle-me-Sistemi) | AES, DES ve RSA ile şifreli istemci-sunucu uygulaması |
+| [**Şifreli Haberleşme Sistemi**](https://github.com/ibrahimtata/Kriptografik-Haberle-me-Sistemi) | AES, DES, RSA ve ECC ile şifreli istemci-sunucu uygulaması |
 | [**Random Forest Sınıflandırma**](https://github.com/ibrahimtata/Makine-Ogrenmesi-RandomForestClassifier) | Makine öğrenmesiyle veri sınıflandırma |
 | [**XOR – Yapay Sinir Ağı**](https://github.com/ibrahimtata/XOR-probleminin-yapay-sinir-aglarla-cozulmesi) | XOR problemini çözen yapay sinir ağı |
 
-<p align="center"><img src="https://raw.githubusercontent.com/ibrahimtata/XOR-probleminin-yapay-sinir-aglarla-cozulmesi/main/xor-egitim.svg" width="300" alt="XOR eğitimi"> <img src="https://raw.githubusercontent.com/ibrahimtata/Makine-Ogrenmesi-RandomForestClassifier/main/rf-sonuclar.svg" width="380" alt="Random Forest sonuçları"></p>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2ea043,50:1f8a7a,100:0d1117&height=110&section=footer&animation=twinkling" width="100%">
