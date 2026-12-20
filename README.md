@@ -30,11 +30,6 @@ Gerçek işletmelerde kullanılan uygulamalar geliştiriyorum: kantin yönetim s
 
 | Proje | Açıklama |
 | --- | --- |
-| **Mr.North Kantin** | Barkodla stok, fiyat ve satış yönetimi; masaüstü ve birebir aynı web sürümü |
-| **Muhasebe Programı** | İnternetsiz çalışan masaüstü muhasebe: cari hesaplar, faturalar, stok, kasa, raporlar |
-| **ML3BNA** | Halı saha rezervasyon sistemi, WhatsApp onayı ve e-posta kodlu yönetim paneli |
-| **IYC Kantin** | Kantin sistemine bağlı borç takip uygulaması |
-| **Çamaşırhane Randevu** | Makine randevusu ve anahtar teslimi için web uygulaması |
 | [**Şifreli Haberleşme Sistemi**](https://github.com/ibrahimtata/Kriptografik-Haberle-me-Sistemi) | AES, DES, RSA ve ECC ile şifreli istemci-sunucu uygulaması |
 | [**Random Forest Sınıflandırma**](https://github.com/ibrahimtata/Makine-Ogrenmesi-RandomForestClassifier) | Makine öğrenmesiyle veri sınıflandırma |
 | [**XOR – Yapay Sinir Ağı**](https://github.com/ibrahimtata/XOR-probleminin-yapay-sinir-aglarla-cozulmesi) | XOR problemini çözen yapay sinir ağı |
