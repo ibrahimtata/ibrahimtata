@@ -9,7 +9,7 @@
 
 ### Hakkımda
 
-Gerçek işletmelerde kullanılan uygulamalar geliştiriyorum: kantin yönetim sistemi, muhasebe programı, borç takip ve randevu sistemleri, ticari web siteleri. İşletme sahiplerinin ihtiyaçlarını sade ve kullanışlı sistemlere dönüştürmeyi seviyorum. Yapay zekâ destekli geliştirme (Vibe Coding) ile fikirden yayına kadar hızlı çalışıyorum.
+İşletme sahiplerinin ihtiyaçlarını sade ve kullanışlı sistemlere dönüştürmeyi seviyorum. Yapay zekâ destekli geliştirme (Vibe Coding) ile fikirden yayına kadar hızlı çalışıyorum.
 
 - 💼 Frontend stajı: **Scramblebit Pazarlama Programlama** (İstanbul)
 - 🛒 Yazılım stajı: **Bozaroğlu Ticaret** (Reyhanlı, Hatay)
